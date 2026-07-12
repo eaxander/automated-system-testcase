@@ -1,0 +1,2 @@
+val nums = intArrayOf(1, 2, 3, 4, 5)
+val firstNumber = nums[0]

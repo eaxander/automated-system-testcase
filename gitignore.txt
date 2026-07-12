@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environment
+venv/
+env/
+.venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database (не храните рабочую БД с данными в репозитории)
+*.db
+*.sqlite3
+
+# Логи
+*.log
+
+# Qt Designer autosave
+*.ui.bak
+
+# Скомпилированные ресурсы Qt (если генерируются автоматически из .qrc)
+# tc_resources.py
+
+# Личные / временные файлы
+*.tmp
+~$*
